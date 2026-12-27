@@ -20,7 +20,7 @@ own cells in real silicon — the number that my device model, my
 characterizer and the signoff STA each predicted, and that nothing has
 yet been able to falsify.
 
-- **[Die viewer](https://joonatanalanampa.github.io/vertical-slice/)** — the
+- **[Die viewer](https://joaln27.github.io/vertical-slice/)** — the
   actual layout, 2D and 3D, rebuilt by CI on every green run
 - [PLAN.md](PLAN.md) — the vertical slice, phase by phase, and what the
   measurement is actually for
